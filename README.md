@@ -125,7 +125,7 @@ notepad .env
 ### macOS / Linux
 
 ```bash
-git clone 
+git clone https://github.com/perfectdoomsday/revy-financial-assistant.git
 cd revy-financial-assistant
 python3.11 -m venv .venv
 source .venv/bin/activate
