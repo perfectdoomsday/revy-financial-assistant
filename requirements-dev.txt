@@ -1,0 +1,8 @@
+-r requirements.txt
+pytest>=8.0
+ruff>=0.8
+bandit>=1.7
+pip-audit>=2.7
+ragas>=0.4,<0.5
+datasets>=3.0
+langsmith>=0.2

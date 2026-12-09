@@ -1,0 +1,16 @@
+services:
+  revy:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      QDRANT_PATH: /app/data/qdrant
+      USAGE_DB_PATH: /app/data/usage.sqlite3
+    volumes:
+      - revy-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  revy-data:

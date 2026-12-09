@@ -1,0 +1,17 @@
+[project]
+name = "revy-financial-assistant"
+version = "1.0.0"
+description = "Multimodal financial document assistant using Groq vision, Docling, LangChain, and Qdrant."
+requires-python = ">=3.10,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]

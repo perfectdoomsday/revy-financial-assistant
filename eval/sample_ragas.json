@@ -1,0 +1,10 @@
+[
+  {
+    "question": "Why is the highlighted cloud compute charge on this statement?",
+    "answer": "The statement descriptor identifies a cloud compute usage charge, but it does not identify the exact instance, region, runtime, or project. Reconcile the itemized usage export for the billing period before assigning the cost.",
+    "contexts": [
+      "A card descriptor such as a cloud provider plus EC2 Usage can support the conclusion that the charge relates to that provider's compute service, but it does not establish the exact instance, region, runtime, workload, or user. Reconcile the invoice's itemized usage records before assigning the charge to a team or project."
+    ],
+    "ground_truth": "The statement indicates a cloud compute usage charge. The exact resource and workload cannot be established without itemized usage records."
+  }
+]
